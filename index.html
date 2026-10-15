@@ -1,317 +1,304 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Shraddha Chemical — Semiconductor & Electronic Grade Chemicals</title>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <title>Shraddha Chemical — Alumina 99% to 99.99% & Sodium Silicate Supplier</title>
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet"/>
   <style>
     :root {
-      --navy: #0B1F3A;
-      --blue: #0066CC;
-      --teal: #00A896;
-      --bg: #F4F7FB;
-      --white: #ffffff;
-      --charcoal: #1A1A2E;
-      --gray: #6B7280;
-      --light-gray: #E8EDF4;
-      --amber: #F59E0B;
-      --amber-light: #FEF3C7;
+      --navy:#0B1F3A; --blue:#0066CC; --teal:#00A896;
+      --bg:#F4F7FB; --white:#ffffff; --charcoal:#1A1A2E;
+      --gray:#6B7280; --light-gray:#E8EDF4;
+      --green:#16a34a; --green-light:#dcfce7;
+      --amber:#F59E0B; --amber-bg:#fffbeb;
+      box-sizing:border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
     }
+    html { scroll-behavior:smooth; scroll-padding-top: env(safe-area-inset-top, 0px); }
     * { margin:0; padding:0; box-sizing:border-box; }
-    html { scroll-behavior: smooth; }
     body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--charcoal); overflow-x:hidden; }
     h1,h2,h3,h4,h5 { font-family:'Syne',sans-serif; }
 
-    /* NAV */
+    /* ── NAV ── */
     nav {
       position:fixed; top:0; left:0; right:0; z-index:1000;
       background:rgba(11,31,58,0.97); backdrop-filter:blur(12px);
       display:flex; align-items:center; justify-content:space-between;
       padding:0 5%; height:68px;
-      border-bottom:1px solid rgba(0,168,150,0.2);
+      border-bottom:1px solid rgba(0,168,150,0.18);
+      top: env(safe-area-inset-top, 0px);
     }
-    .nav-logo { font-family:'Syne',sans-serif; font-weight:800; font-size:1.2rem; color:#fff; }
+    .nav-logo { font-family:'Syne',sans-serif; font-weight:800; font-size:1.2rem; color:#fff; letter-spacing:-0.01em; }
     .nav-logo span { color:var(--teal); }
-    .nav-links { display:flex; gap:2rem; list-style:none; }
-    .nav-links a { color:rgba(255,255,255,0.7); text-decoration:none; font-size:0.88rem; font-weight:500; transition:color 0.2s; }
+    .nav-links { display:flex; gap:1.75rem; list-style:none; }
+    .nav-links a { color:rgba(255,255,255,0.68); text-decoration:none; font-size:0.86rem; font-weight:500; transition:color .2s; }
     .nav-links a:hover { color:var(--teal); }
-    .nav-cta { background:var(--teal); color:#fff !important; padding:0.45rem 1.2rem; border-radius:4px; font-weight:600 !important; }
+    .nav-cta { background:var(--teal); color:#fff !important; padding:.45rem 1.15rem; border-radius:4px; font-weight:600 !important; transition:background .2s !important; }
     .nav-cta:hover { background:#008f7e !important; }
 
-    /* STATUS BANNER */
+    /* ── LIVE STATUS BANNER ── */
     .status-banner {
-      margin-top:68px;
-      background: linear-gradient(90deg, #78350f, #92400e);
-      padding: 0.7rem 5%;
-      display:flex; align-items:center; justify-content:center; gap:0.75rem;
-      text-align:center;
+      margin-top: calc(68px + env(safe-area-inset-top, 0px));
+      background:linear-gradient(90deg,#14532d,#166534);
+      padding:.65rem 5%;
+      display:flex; align-items:center; justify-content:center; gap:.75rem; text-align:center;
     }
-    .status-banner .dot {
-      width:8px; height:8px; border-radius:50%; background:var(--amber);
-      animation: blink 1.5s infinite;
-      flex-shrink:0;
-    }
-    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
-    .status-banner p {
-      font-size:0.82rem; color:#FDE68A; font-weight:500; line-height:1.5;
-    }
+    .status-banner .dot { width:8px; height:8px; border-radius:50%; background:#4ade80; animation:blink 1.5s infinite; flex-shrink:0; }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.3} }
+    .status-banner p { font-size:.8rem; color:#bbf7d0; font-weight:500; line-height:1.5; }
     .status-banner strong { color:#fff; }
 
-    /* HERO */
+    /* ── HERO ── */
     #home {
       min-height:100vh;
       background:linear-gradient(140deg,#0B1F3A 0%,#0d2a50 60%,#0B1F3A 100%);
       display:flex; align-items:center; padding:0 5%;
       position:relative; overflow:hidden;
     }
-    .hero-grid {
-      position:absolute; inset:0;
-      background-image: linear-gradient(rgba(0,168,150,0.06) 1px,transparent 1px), linear-gradient(90deg,rgba(0,168,150,0.06) 1px,transparent 1px);
-      background-size:60px 60px;
-      animation:gridMove 20s linear infinite;
-    }
+    .hero-grid { position:absolute; inset:0; background-image:linear-gradient(rgba(0,168,150,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,168,150,.06) 1px,transparent 1px); background-size:60px 60px; animation:gridMove 20s linear infinite; }
     @keyframes gridMove { 0%{background-position:0 0} 100%{background-position:60px 60px} }
-    .hero-orb { position:absolute; border-radius:50%; filter:blur(80px); opacity:0.13; }
+    .hero-orb { position:absolute; border-radius:50%; filter:blur(80px); opacity:.12; }
     .orb1 { width:500px; height:500px; background:var(--blue); right:-80px; top:-80px; }
     .orb2 { width:300px; height:300px; background:var(--teal); left:5%; bottom:5%; }
-    .hero-content { position:relative; z-index:2; max-width:780px; animation:fadeUp 0.9s ease both; }
+    .hero-content { position:relative; z-index:2; max-width:800px; animation:fadeUp .9s ease both; }
     @keyframes fadeUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
 
-    .hero-stage-pill {
-      display:inline-flex; align-items:center; gap:0.6rem;
-      background:rgba(245,158,11,0.15); border:1px solid rgba(245,158,11,0.4);
-      color:#FCD34D; padding:0.4rem 1rem; border-radius:100px;
-      font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;
-      margin-bottom:1.5rem;
+    .hero-live-pill {
+      display:inline-flex; align-items:center; gap:.6rem;
+      background:rgba(22,163,74,.18); border:1px solid rgba(74,222,128,.4);
+      color:#86efac; padding:.4rem 1rem; border-radius:100px;
+      font-size:.76rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:1.5rem;
     }
-    .hero-stage-pill::before { content:''; width:6px; height:6px; border-radius:50%; background:#FCD34D; animation:blink 1.5s infinite; }
+    .hero-live-pill::before { content:''; width:6px; height:6px; border-radius:50%; background:#4ade80; animation:blink 1.5s infinite; }
 
-    .hero-title { font-size:clamp(2.2rem,5vw,3.8rem); font-weight:800; color:#fff; line-height:1.1; letter-spacing:-0.03em; margin-bottom:1.2rem; }
+    .hero-title { font-size:clamp(2.1rem,4.8vw,3.7rem); font-weight:800; color:#fff; line-height:1.1; letter-spacing:-.03em; margin-bottom:1.15rem; }
     .hero-title span { color:var(--teal); }
-    .hero-sub { font-size:1.05rem; color:rgba(255,255,255,0.62); line-height:1.75; max-width:580px; margin-bottom:2.4rem; }
+    .hero-sub { font-size:1.03rem; color:rgba(255,255,255,.62); line-height:1.78; max-width:600px; margin-bottom:2rem; }
 
-    .hero-transparent-note {
-      background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.12);
-      border-left:3px solid var(--teal);
-      border-radius:8px; padding:1rem 1.25rem;
-      font-size:0.88rem; color:rgba(255,255,255,0.65); line-height:1.7;
-      margin-bottom:2rem; max-width:580px;
+    .hero-stage-cards {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:.75rem;
+      max-width:620px; margin-bottom:2.2rem;
     }
-    .hero-transparent-note strong { color:var(--teal); }
+    .hsc {
+      background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1);
+      border-radius:10px; padding:.85rem 1rem; text-align:center;
+    }
+    .hsc.active { border-color:rgba(74,222,128,.5); background:rgba(22,163,74,.12); }
+    .hsc.soon { border-color:rgba(245,158,11,.4); background:rgba(245,158,11,.08); }
+    .hsc.future { border-color:rgba(148,163,184,.2); }
+    .hsc-icon { font-size:1.3rem; margin-bottom:.3rem; }
+    .hsc-label { font-size:.67rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.2rem; }
+    .hsc.active .hsc-label { color:#4ade80; }
+    .hsc.soon .hsc-label { color:#fcd34d; }
+    .hsc.future .hsc-label { color:#64748b; }
+    .hsc-name { font-family:'Syne',sans-serif; font-size:.82rem; font-weight:700; color:#fff; }
+    .hsc-time { font-size:.72rem; color:rgba(255,255,255,.45); margin-top:.2rem; }
 
     .hero-btns { display:flex; gap:1rem; flex-wrap:wrap; }
-    .btn-primary { background:var(--teal); color:#fff; padding:0.85rem 2rem; border-radius:6px; font-family:'Syne',sans-serif; font-weight:700; font-size:0.95rem; text-decoration:none; transition:all 0.2s; border:none; cursor:pointer; display:inline-block; }
-    .btn-primary:hover { background:#008f7e; transform:translateY(-2px); box-shadow:0 8px 25px rgba(0,168,150,0.3); }
-    .btn-outline { background:transparent; color:#fff; padding:0.85rem 2rem; border-radius:6px; font-family:'Syne',sans-serif; font-weight:700; font-size:0.95rem; text-decoration:none; border:1px solid rgba(255,255,255,0.3); transition:all 0.2s; display:inline-block; }
+    .btn-primary { background:var(--teal); color:#fff; padding:.85rem 2rem; border-radius:6px; font-family:'Syne',sans-serif; font-weight:700; font-size:.93rem; text-decoration:none; transition:all .2s; border:none; cursor:pointer; display:inline-block; }
+    .btn-primary:hover { background:#008f7e; transform:translateY(-2px); box-shadow:0 8px 25px rgba(0,168,150,.3); }
+    .btn-outline { background:transparent; color:#fff; padding:.85rem 2rem; border-radius:6px; font-family:'Syne',sans-serif; font-weight:700; font-size:.93rem; text-decoration:none; border:1px solid rgba(255,255,255,.28); transition:all .2s; display:inline-block; }
     .btn-outline:hover { border-color:var(--teal); color:var(--teal); transform:translateY(-2px); }
 
-    /* SECTION BASICS */
+    /* ── SHARED ── */
     section { scroll-margin-top:68px; }
-    .section-tag { display:inline-block; font-size:0.72rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--teal); margin-bottom:0.6rem; }
-    .section-title { font-size:clamp(1.7rem,3.5vw,2.5rem); font-weight:800; color:var(--navy); letter-spacing:-0.03em; line-height:1.15; }
-    .section-sub { color:var(--gray); font-size:0.95rem; line-height:1.75; margin-top:0.75rem; }
+    .section-tag { display:inline-block; font-size:.71rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--teal); margin-bottom:.6rem; }
+    .section-title { font-size:clamp(1.7rem,3.5vw,2.45rem); font-weight:800; color:var(--navy); letter-spacing:-.03em; line-height:1.15; }
+    .section-sub { color:var(--gray); font-size:.93rem; line-height:1.78; margin-top:.75rem; }
 
-    /* JOURNEY / ROADMAP */
-    #journey {
-      padding:6rem 5%;
-      background:var(--white);
-    }
-    .journey-inner { max-width:1100px; margin:auto; }
+    /* ── ROADMAP ── */
+    #journey { padding:6rem 5%; background:var(--white); }
+    .journey-inner { max-width:1080px; margin:auto; }
     .journey-header { text-align:center; max-width:600px; margin:0 auto 4rem; }
 
-    .roadmap {
-      position:relative;
-      display:grid; grid-template-columns:repeat(4,1fr); gap:0;
-    }
+    .roadmap { display:grid; grid-template-columns:repeat(3,1fr); gap:0; position:relative; }
     .roadmap::before {
-      content:'';
-      position:absolute; top:52px; left:12.5%; right:12.5%;
-      height:2px; background:linear-gradient(90deg, var(--teal), var(--blue), #cbd5e1);
+      content:''; position:absolute; top:48px; left:16.5%; right:16.5%;
+      height:2px;
+      background:linear-gradient(90deg, #16a34a 0%, #16a34a 33%, var(--amber) 33%, var(--amber) 34%, #CBD5E1 34%);
       z-index:0;
     }
-    .roadmap-step { text-align:center; padding:0 1rem; position:relative; z-index:1; }
-    .step-circle {
-      width:52px; height:52px; border-radius:50%;
-      display:flex; align-items:center; justify-content:center;
-      font-size:1.3rem; margin:0 auto 1.25rem;
-      position:relative;
-    }
-    .step-circle.done { background:linear-gradient(135deg,var(--teal),#00c4af); box-shadow:0 0 0 6px rgba(0,168,150,0.15); }
-    .step-circle.active { background:linear-gradient(135deg,#F59E0B,#D97706); box-shadow:0 0 0 6px rgba(245,158,11,0.2); animation:activeGlow 2s ease-in-out infinite; }
-    @keyframes activeGlow { 0%,100%{box-shadow:0 0 0 6px rgba(245,158,11,0.2)} 50%{box-shadow:0 0 0 12px rgba(245,158,11,0.08)} }
+    .roadmap-step { text-align:center; padding:0 1.2rem; position:relative; z-index:1; }
+    .step-circle { width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.25rem; margin:0 auto 1.25rem; }
+    .step-circle.done { background:linear-gradient(135deg,#16a34a,#22c55e); box-shadow:0 0 0 6px rgba(22,163,74,.15); }
+    .step-circle.active { background:linear-gradient(135deg,#F59E0B,#D97706); box-shadow:0 0 0 6px rgba(245,158,11,.18); animation:activeGlow 2s ease-in-out infinite; }
     .step-circle.pending { background:#E8EDF4; border:2px dashed #CBD5E1; }
+    @keyframes activeGlow { 0%,100%{box-shadow:0 0 0 6px rgba(245,158,11,.18)} 50%{box-shadow:0 0 0 14px rgba(245,158,11,.06)} }
 
-    .step-status {
-      font-size:0.68rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;
-      margin-bottom:0.5rem;
-    }
-    .step-status.done { color:var(--teal); }
+    .step-status { font-size:.67rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; margin-bottom:.5rem; }
+    .step-status.done { color:#16a34a; }
     .step-status.active { color:var(--amber); }
     .step-status.pending { color:#94a3b8; }
 
-    .roadmap-step h4 { font-size:0.95rem; font-weight:700; color:var(--navy); margin-bottom:0.4rem; }
-    .roadmap-step p { font-size:0.8rem; color:var(--gray); line-height:1.5; }
+    .roadmap-step h4 { font-size:1rem; font-weight:700; color:var(--navy); margin-bottom:.45rem; }
+    .roadmap-step p { font-size:.81rem; color:var(--gray); line-height:1.6; }
+    .roadmap-step .timeline-chip {
+      display:inline-block; margin-top:.6rem;
+      background:var(--bg); border:1px solid var(--light-gray);
+      border-radius:100px; padding:.2rem .7rem;
+      font-size:.7rem; font-weight:700; color:var(--gray);
+    }
+    .roadmap-step.active-step .timeline-chip { background:#fffbeb; border-color:#fde68a; color:#92400e; }
 
-    .step-check { color:#fff; font-size:1rem; }
-    .step-spin { color:#fff; font-size:1rem; animation:spin 3s linear infinite; }
-    @keyframes spin { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
-    .step-lock { color:#94a3b8; font-size:1rem; }
-
-    .journey-note {
+    .journey-transparency {
       margin-top:3.5rem;
-      background:linear-gradient(135deg,#fffbeb,#fef9ee);
-      border:1px solid #FDE68A;
+      background:var(--green-light); border:1px solid #86efac;
       border-radius:12px; padding:1.75rem 2rem;
       display:flex; gap:1.25rem; align-items:flex-start;
     }
-    .journey-note .note-icon { font-size:1.6rem; flex-shrink:0; }
-    .journey-note h4 { font-family:'Syne',sans-serif; font-weight:700; color:#92400e; margin-bottom:0.4rem; }
-    .journey-note p { font-size:0.88rem; color:#78350f; line-height:1.7; }
+    .journey-transparency .t-icon { font-size:1.7rem; flex-shrink:0; }
+    .journey-transparency h4 { font-family:'Syne',sans-serif; font-weight:700; color:#14532d; margin-bottom:.4rem; font-size:1rem; }
+    .journey-transparency p { font-size:.87rem; color:#166534; line-height:1.75; }
 
-    /* ABOUT */
-    #about {
-      padding:6rem 5%;
-      background:var(--navy);
-      position:relative; overflow:hidden;
-    }
-    #about::before { content:''; position:absolute; right:-200px; top:-200px; width:600px; height:600px; background:radial-gradient(circle,rgba(0,102,204,0.12),transparent 70%); border-radius:50%; }
-    .about-inner { max-width:1100px; margin:auto; display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; position:relative; z-index:1; }
+    /* ── ABOUT ── */
+    #about { padding:6rem 5%; background:var(--navy); position:relative; overflow:hidden; }
+    #about::before { content:''; position:absolute; right:-200px; top:-200px; width:600px; height:600px; background:radial-gradient(circle,rgba(0,102,204,.12),transparent 70%); border-radius:50%; }
+    .about-inner { max-width:1080px; margin:auto; display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; position:relative; z-index:1; }
     .about-text .section-title { color:#fff; }
-    .about-text .section-sub { color:rgba(255,255,255,0.55); }
-    .about-story { color:rgba(255,255,255,0.65); font-size:0.93rem; line-height:1.85; margin-top:1.25rem; }
-    .about-values { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-top:2rem; }
-    .value-pill { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); border-radius:8px; padding:1rem 1.2rem; }
-    .value-pill h4 { font-size:0.82rem; font-weight:700; color:var(--teal); margin-bottom:0.25rem; }
-    .value-pill p { font-size:0.78rem; color:rgba(255,255,255,0.45); line-height:1.5; }
-    .about-mission { background:rgba(0,168,150,0.1); border:1px solid rgba(0,168,150,0.3); border-radius:16px; padding:2.5rem; }
-    .about-mission .label { font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:var(--teal); font-weight:700; margin-bottom:1rem; }
-    .about-mission .mission-text { font-family:'Syne',sans-serif; font-size:1.15rem; font-weight:600; color:#fff; line-height:1.65; }
-    .about-mission .vision-text { font-size:0.88rem; color:rgba(255,255,255,0.55); line-height:1.75; margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,0.1); }
-    .founders-note { margin-top:1.5rem; background:rgba(255,255,255,0.05); border-radius:10px; padding:1.25rem; font-size:0.84rem; color:rgba(255,255,255,0.55); line-height:1.7; font-style:italic; border-left:3px solid var(--teal); }
+    .about-text .section-sub { color:rgba(255,255,255,.55); }
+    .about-story { color:rgba(255,255,255,.65); font-size:.91rem; line-height:1.88; margin-top:1.2rem; }
+    .about-values { display:grid; grid-template-columns:1fr 1fr; gap:.9rem; margin-top:2rem; }
+    .value-pill { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:8px; padding:1rem 1.15rem; }
+    .value-pill h4 { font-size:.8rem; font-weight:700; color:var(--teal); margin-bottom:.25rem; }
+    .value-pill p { font-size:.77rem; color:rgba(255,255,255,.42); line-height:1.5; }
+    .about-mission { background:rgba(0,168,150,.1); border:1px solid rgba(0,168,150,.28); border-radius:16px; padding:2.5rem; }
+    .about-mission .m-label { font-size:.7rem; text-transform:uppercase; letter-spacing:.1em; color:var(--teal); font-weight:700; margin-bottom:1rem; }
+    .about-mission .mission-text { font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:600; color:#fff; line-height:1.68; }
+    .about-mission .vision-text { font-size:.87rem; color:rgba(255,255,255,.52); line-height:1.78; margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,.1); }
+    .founders-note { margin-top:1.5rem; background:rgba(255,255,255,.05); border-radius:8px; padding:1.15rem; font-size:.82rem; color:rgba(255,255,255,.5); line-height:1.72; font-style:italic; border-left:3px solid var(--teal); }
 
-    /* PRODUCTS */
+    /* ── PRODUCTS ── */
     #products { padding:6rem 5%; background:var(--bg); }
-    .products-inner { max-width:1100px; margin:auto; }
-    .products-header { text-align:center; max-width:620px; margin:0 auto 1.5rem; }
-    .products-disclaimer {
-      max-width:700px; margin:0 auto 3.5rem;
-      background:#EFF6FF; border:1px solid #BFDBFE; border-radius:10px;
-      padding:1rem 1.5rem; text-align:center;
-      font-size:0.85rem; color:#1d4ed8; line-height:1.6;
+    .products-inner { max-width:1080px; margin:auto; }
+    .products-header { text-align:center; max-width:640px; margin:0 auto 1.5rem; }
+    .products-supply-badge {
+      display:inline-flex; align-items:center; gap:.5rem;
+      background:var(--green-light); border:1px solid #86efac;
+      color:#15803d; padding:.35rem 1rem; border-radius:100px;
+      font-size:.76rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase;
+      margin-bottom:1rem;
     }
-    .products-disclaimer strong { font-weight:700; }
-    .product-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:2rem; }
-    .product-card { background:var(--white); border-radius:16px; overflow:hidden; border:1px solid var(--light-gray); transition:all 0.3s; }
-    .product-card:hover { transform:translateY(-5px); box-shadow:0 18px 45px rgba(11,31,58,0.11); }
+    .products-supply-badge::before { content:''; width:6px; height:6px; border-radius:50%; background:#22c55e; animation:blink 1.5s infinite; }
+    .products-note {
+      max-width:700px; margin:0 auto 3.5rem;
+      background:#eff6ff; border:1px solid #bfdbfe; border-radius:10px;
+      padding:1rem 1.5rem; text-align:center; font-size:.84rem; color:#1d4ed8; line-height:1.65;
+    }
+
+    /* Product card layout — 2 wide */
+    .product-cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:2rem; }
+    .product-card { background:var(--white); border-radius:16px; overflow:hidden; border:1px solid var(--light-gray); transition:all .3s; }
+    .product-card:hover { transform:translateY(-5px); box-shadow:0 18px 45px rgba(11,31,58,.11); }
     .product-card-top { padding:2rem 2rem 1.5rem; background:linear-gradient(135deg,var(--navy),#0d2a50); position:relative; overflow:hidden; }
-    .product-card-top::after { content:''; position:absolute; bottom:-30px; right:-30px; width:120px; height:120px; border-radius:50%; border:2px solid rgba(0,168,150,0.15); }
-    .product-emoji { font-size:2.2rem; margin-bottom:0.75rem; }
-    .product-card-top h3 { font-size:1.2rem; font-weight:700; color:#fff; margin-bottom:0.5rem; }
-    .product-grade { display:inline-block; background:rgba(0,168,150,0.2); color:var(--teal); font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; padding:0.25rem 0.75rem; border-radius:100px; border:1px solid rgba(0,168,150,0.35); }
-    .product-future-tag { display:inline-block; background:rgba(245,158,11,0.2); color:#FCD34D; font-size:0.72rem; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; padding:0.25rem 0.7rem; border-radius:100px; border:1px solid rgba(245,158,11,0.3); margin-left:0.4rem; }
+    .product-card-top::after { content:''; position:absolute; bottom:-30px; right:-30px; width:120px; height:120px; border-radius:50%; border:2px solid rgba(0,168,150,.13); }
+    .product-emoji { font-size:2.2rem; margin-bottom:.75rem; }
+    .product-card-top h3 { font-size:1.2rem; font-weight:700; color:#fff; margin-bottom:.55rem; }
+    .badge-row { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; }
+    .product-grade { background:rgba(0,168,150,.2); color:var(--teal); font-size:.7rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; padding:.22rem .7rem; border-radius:100px; border:1px solid rgba(0,168,150,.35); }
+    .badge-live { background:rgba(22,163,74,.25); color:#4ade80; font-size:.7rem; font-weight:700; letter-spacing:.07em; text-transform:uppercase; padding:.22rem .7rem; border-radius:100px; border:1px solid rgba(74,222,128,.35); }
+    .badge-byproduct { background:rgba(245,158,11,.2); color:#fcd34d; font-size:.7rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:.22rem .7rem; border-radius:100px; border:1px solid rgba(245,158,11,.35); }
     .product-card-body { padding:1.75rem 2rem 2rem; }
-    .product-tagline { font-style:italic; color:var(--blue); font-size:0.88rem; margin-bottom:1rem; font-weight:500; }
-    .product-desc { font-size:0.86rem; color:var(--gray); line-height:1.7; margin-bottom:1.5rem; }
-    .spec-table { width:100%; border-collapse:collapse; font-size:0.82rem; }
+    .product-tagline { font-style:italic; color:var(--blue); font-size:.88rem; margin-bottom:1rem; font-weight:500; }
+    .product-desc { font-size:.86rem; color:var(--gray); line-height:1.72; margin-bottom:1.5rem; }
+    .spec-table { width:100%; border-collapse:collapse; font-size:.81rem; }
     .spec-table tr { border-bottom:1px solid var(--light-gray); }
     .spec-table tr:last-child { border-bottom:none; }
-    .spec-table td { padding:0.55rem 0; vertical-align:top; }
-    .spec-table td:first-child { color:var(--gray); width:42%; font-weight:500; }
+    .spec-table td { padding:.52rem 0; vertical-align:top; }
+    .spec-table td:first-child { color:var(--gray); width:44%; font-weight:500; }
     .spec-table td:last-child { color:var(--charcoal); font-weight:600; }
-    .product-industries { margin-top:1.5rem; padding-top:1.25rem; border-top:1px solid var(--light-gray); }
-    .product-industries .label { font-size:0.7rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--gray); font-weight:700; margin-bottom:0.6rem; }
-    .industry-tags { display:flex; flex-wrap:wrap; gap:0.4rem; }
-    .industry-tag { background:#EBF4FF; color:var(--blue); font-size:0.75rem; font-weight:600; padding:0.3rem 0.7rem; border-radius:4px; }
+    .product-avail {
+      margin-top:1.4rem; padding:1rem 1.15rem; border-radius:8px;
+      font-size:.81rem; line-height:1.6;
+    }
+    .product-avail.avail-now { background:#dcfce7; border:1px solid #86efac; color:#14532d; }
+    .product-avail.avail-soon { background:#fffbeb; border:1px solid #fde68a; color:#78350f; }
+    .product-avail strong { font-weight:700; }
+    .industry-tags { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:1rem; }
+    .industry-tag { background:#eff6ff; color:var(--blue); font-size:.74rem; font-weight:600; padding:.28rem .68rem; border-radius:4px; }
+
     .products-cta { margin-top:3.5rem; background:linear-gradient(135deg,var(--navy),#0d2a50); border-radius:16px; padding:3rem; text-align:center; position:relative; overflow:hidden; }
-    .products-cta::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(0,168,150,0.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,168,150,0.05) 1px,transparent 1px); background-size:40px 40px; }
-    .products-cta h3 { font-size:1.5rem; color:#fff; margin-bottom:0.75rem; position:relative; }
-    .products-cta p { color:rgba(255,255,255,0.6); font-size:0.92rem; margin-bottom:1.75rem; position:relative; }
+    .products-cta::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(0,168,150,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(0,168,150,.05) 1px,transparent 1px); background-size:40px 40px; }
+    .products-cta h3 { font-size:1.45rem; color:#fff; margin-bottom:.7rem; position:relative; }
+    .products-cta p { color:rgba(255,255,255,.58); font-size:.9rem; margin-bottom:1.75rem; position:relative; }
     .products-cta .btn-primary { position:relative; }
 
-    /* CONTACT */
+    /* ── CONTACT ── */
     #contact { padding:6rem 5%; background:var(--white); }
-    .contact-inner { max-width:1100px; margin:auto; display:grid; grid-template-columns:1fr 1.4fr; gap:5rem; align-items:start; }
-    .contact-info .section-sub { margin-bottom:2.5rem; }
-    .contact-detail { display:flex; align-items:flex-start; gap:1rem; margin-bottom:1.5rem; }
+    .contact-inner { max-width:1080px; margin:auto; display:grid; grid-template-columns:1fr 1.4fr; gap:5rem; align-items:start; }
+    .contact-detail { display:flex; align-items:flex-start; gap:1rem; margin-bottom:1.4rem; }
     .contact-icon { width:42px; height:42px; min-width:42px; background:linear-gradient(135deg,var(--teal),var(--blue)); border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:1rem; }
-    .contact-detail-text h4 { font-size:0.75rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--gray); font-weight:700; margin-bottom:0.2rem; }
-    .contact-detail-text p { font-size:0.93rem; color:var(--charcoal); font-weight:500; }
-    .why-contact { background:var(--bg); border-radius:12px; padding:1.5rem; margin-top:2rem; }
-    .why-contact h4 { font-size:0.85rem; font-weight:700; color:var(--navy); margin-bottom:0.85rem; }
+    .contact-detail-text h4 { font-size:.73rem; text-transform:uppercase; letter-spacing:.08em; color:var(--gray); font-weight:700; margin-bottom:.2rem; }
+    .contact-detail-text p { font-size:.92rem; color:var(--charcoal); font-weight:500; }
+    .why-contact { background:var(--bg); border-radius:12px; padding:1.4rem; margin-top:1.75rem; }
+    .why-contact h4 { font-size:.84rem; font-weight:700; color:var(--navy); margin-bottom:.8rem; }
     .why-contact ul { list-style:none; }
-    .why-contact li { font-size:0.85rem; color:var(--gray); padding:0.35rem 0; display:flex; align-items:center; gap:0.6rem; }
-    .why-contact li::before { content:'→'; color:var(--teal); font-weight:700; }
+    .why-contact li { font-size:.83rem; color:var(--gray); padding:.32rem 0; display:flex; align-items:flex-start; gap:.6rem; line-height:1.5; }
+    .why-contact li::before { content:'→'; color:var(--teal); font-weight:700; flex-shrink:0; }
     .contact-form { background:var(--bg); border-radius:16px; padding:2.5rem; border:1px solid var(--light-gray); }
-    .contact-form h3 { font-size:1.2rem; font-weight:700; color:var(--navy); margin-bottom:1.75rem; }
+    .contact-form h3 { font-size:1.18rem; font-weight:700; color:var(--navy); margin-bottom:1.7rem; }
     .form-row { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
-    .form-group { margin-bottom:1.25rem; }
-    .form-group label { display:block; font-size:0.78rem; font-weight:600; color:var(--charcoal); margin-bottom:0.4rem; text-transform:uppercase; letter-spacing:0.05em; }
-    .form-group input, .form-group select, .form-group textarea { width:100%; background:#fff; border:1px solid var(--light-gray); border-radius:8px; padding:0.75rem 1rem; font-family:'DM Sans',sans-serif; font-size:0.9rem; color:var(--charcoal); outline:none; transition:border-color 0.2s, box-shadow 0.2s; }
-    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color:var(--teal); box-shadow:0 0 0 3px rgba(0,168,150,0.12); }
-    .form-group textarea { resize:vertical; min-height:110px; }
-    .form-submit { width:100%; background:linear-gradient(135deg,var(--teal),var(--blue)); color:#fff; border:none; border-radius:8px; padding:1rem; font-family:'Syne',sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition:all 0.2s; }
-    .form-submit:hover { transform:translateY(-2px); box-shadow:0 8px 25px rgba(0,102,204,0.25); }
+    .form-group { margin-bottom:1.2rem; }
+    .form-group label { display:block; font-size:.76rem; font-weight:600; color:var(--charcoal); margin-bottom:.38rem; text-transform:uppercase; letter-spacing:.05em; }
+    .form-group input,.form-group select,.form-group textarea { width:100%; background:#fff; border:1px solid var(--light-gray); border-radius:8px; padding:.72rem 1rem; font-family:'DM Sans',sans-serif; font-size:.9rem; color:var(--charcoal); outline:none; transition:border-color .2s,box-shadow .2s; }
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus { border-color:var(--teal); box-shadow:0 0 0 3px rgba(0,168,150,.12); }
+    .form-group textarea { resize:vertical; min-height:108px; }
+    .form-submit { width:100%; background:linear-gradient(135deg,var(--teal),var(--blue)); color:#fff; border:none; border-radius:8px; padding:1rem; font-family:'Syne',sans-serif; font-size:1rem; font-weight:700; cursor:pointer; transition:all .2s; }
+    .form-submit:hover { transform:translateY(-2px); box-shadow:0 8px 25px rgba(0,102,204,.25); }
 
-    /* FOOTER */
-    footer { background:var(--navy); padding:3rem 5% 2rem; border-top:1px solid rgba(255,255,255,0.06); }
-    .footer-inner { max-width:1100px; margin:auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem; }
-    .footer-logo { font-family:'Syne',sans-serif; font-weight:800; font-size:1.2rem; color:#fff; }
+    /* ── FOOTER ── */
+    footer { background:var(--navy); padding:3rem 5% 2rem; border-top:1px solid rgba(255,255,255,.06); }
+    .footer-inner { max-width:1080px; margin:auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.5rem; }
+    .footer-logo { font-family:'Syne',sans-serif; font-weight:800; font-size:1.15rem; color:#fff; }
     .footer-logo span { color:var(--teal); }
-    .footer-tagline { font-size:0.78rem; color:rgba(255,255,255,0.35); margin-top:0.3rem; }
+    .footer-tagline { font-size:.76rem; color:rgba(255,255,255,.32); margin-top:.28rem; }
     .footer-links { display:flex; gap:1.75rem; list-style:none; }
-    .footer-links a { color:rgba(255,255,255,0.45); text-decoration:none; font-size:0.82rem; transition:color 0.2s; }
+    .footer-links a { color:rgba(255,255,255,.42); text-decoration:none; font-size:.82rem; transition:color .2s; }
     .footer-links a:hover { color:var(--teal); }
-    .footer-copy { width:100%; text-align:center; font-size:0.76rem; color:rgba(255,255,255,0.22); margin-top:2rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,0.06); }
+    .footer-copy { width:100%; text-align:center; font-size:.74rem; color:rgba(255,255,255,.2); margin-top:2rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,.06); }
 
-    /* REVEAL */
-    .reveal { opacity:0; transform:translateY(24px); transition:opacity 0.65s ease, transform 0.65s ease; }
+    /* ── PURITY RANGE DISPLAY ── */
+    .purity-section { margin:1.4rem 0 1.2rem; }
+    .purity-section .p-label { font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--gray); margin-bottom:.65rem; }
+    .purity-tiers { display:grid; grid-template-columns:repeat(3,1fr); gap:.5rem; }
+    .purity-tier {
+      border-radius:8px; padding:.7rem .6rem; text-align:center;
+      border:1px solid var(--light-gray); position:relative; overflow:hidden;
+    }
+    .purity-tier.t2n { background:#f0fdf4; border-color:#bbf7d0; }
+    .purity-tier.t3n { background:#eff6ff; border-color:#bfdbfe; }
+    .purity-tier.t4n { background:linear-gradient(135deg,#eef2ff,#f0f9ff); border-color:#a5b4fc; }
+    .purity-tier .t-grade { font-family:'Syne',sans-serif; font-weight:800; font-size:1.05rem; margin-bottom:.18rem; }
+    .purity-tier.t2n .t-grade { color:#15803d; }
+    .purity-tier.t3n .t-grade { color:#1d4ed8; }
+    .purity-tier.t4n .t-grade { color:#4338ca; }
+    .purity-tier .t-pct { font-size:.72rem; font-weight:700; color:var(--charcoal); margin-bottom:.18rem; }
+    .purity-tier .t-use { font-size:.66rem; color:var(--gray); line-height:1.4; }
+    .purity-tier.t4n::after { content:'★ TOP'; position:absolute; top:4px; right:5px; font-size:.55rem; font-weight:800; color:#4338ca; letter-spacing:.05em; }
+
+    .purity-bar-wrap { margin-top:.75rem; }
+    .purity-bar-track {
+      height:6px; border-radius:100px;
+      background:linear-gradient(90deg, #86efac 0%, #60a5fa 50%, #818cf8 100%);
+      position:relative;
+    }
+    .purity-bar-labels { display:flex; justify-content:space-between; margin-top:.3rem; }
+    .purity-bar-labels span { font-size:.65rem; color:var(--gray); font-weight:600; }
+
+    /* ── REVEAL ── */
+    .reveal { opacity:0; transform:translateY(22px); transition:opacity .65s ease,transform .65s ease; }
     .reveal.visible { opacity:1; transform:translateY(0); }
 
-    .menu-toggle{
-  display:none;
-  color:#fff;
-  font-size:1.8rem;
-  cursor:pointer;
-}
-
-    /* RESPONSIVE */
+    /* ── RESPONSIVE ── */
     @media(max-width:768px){
-        .menu-toggle{
-    display:block;
-  }
-
-  .nav-links{
-    position:absolute;
-    top:68px;
-    left:0;
-    width:100%;
-    background:rgba(11,31,58,0.98);
-    flex-direction:column;
-    gap:0;
-    display:none;
-    padding:1rem 0;
-    border-top:1px solid rgba(255,255,255,0.1);
-  }
-
-  .nav-links.active{
-    display:flex;
-  }
-
-  .nav-links li{
-    width:100%;
-    text-align:center;
-    padding:0.8rem 0;
-  }
-      .about-inner { grid-template-columns:1fr; gap:2.5rem; }
-      .contact-inner { grid-template-columns:1fr; gap:2.5rem; }
+      .nav-links { display:none; }
+      .about-inner,.contact-inner { grid-template-columns:1fr; gap:2.5rem; }
       .form-row { grid-template-columns:1fr; }
       .about-values { grid-template-columns:1fr; }
-      .roadmap { grid-template-columns:1fr 1fr; gap:2rem; }
+      .roadmap { grid-template-columns:1fr; gap:2rem; }
       .roadmap::before { display:none; }
-    }
-    @media(max-width:480px){
-      .roadmap { grid-template-columns:1fr; }
+      .hero-stage-cards { grid-template-columns:1fr; max-width:100%; }
     }
   </style>
 </head>
@@ -325,17 +312,14 @@
     <li><a href="#journey">Our Journey</a></li>
     <li><a href="#about">About Us</a></li>
     <li><a href="#products">Products</a></li>
-    <li><a href="#contact" class="nav-cta">Connect With Us</a></li>
+    <li><a href="#contact" class="nav-cta">Contact Us</a></li>
   </ul>
-  <div class="menu-toggle" onclick="toggleMenu()">
-  ☰
-</div>
 </nav>
 
-<!-- STATUS BANNER -->
+<!-- LIVE STATUS BANNER -->
 <div class="status-banner">
   <div class="dot"></div>
-  <p><strong>Currently in Process Verification Stage</strong> — We are not yet manufacturing. We are transparently sharing our journey as we build toward full production.</p>
+  <p><strong>🟢 Currently Active at Laboratory Scale</strong> — Supplying Alumina (99% to 99.99% purity · 2N / 3N / 4N grades) &amp; Sodium Silicate. Pilot plant targeted October 2027.</p>
 </div>
 
 <!-- HERO -->
@@ -344,15 +328,34 @@
   <div class="hero-orb orb1"></div>
   <div class="hero-orb orb2"></div>
   <div class="hero-content">
-    <div class="hero-stage-pill">Pre-Manufacturing Stage</div>
-    <h1 class="hero-title">Building the Future of<br><span>Semiconductor Chemicals</span><br>in India</h1>
-    <p class="hero-sub">Shraddha Chemical is developing ultra-pure semiconductor and electronic grade chemicals — Copper Sulfate, Aluminium Oxide, and Colloidal Silica — for India's growing electronics manufacturing sector.</p>
-    <div class="hero-transparent-note">
-      <strong>A note of transparency:</strong> We are currently in the process verification stage. Manufacturing has not started yet. Once our process is validated, we will move to plant construction, licensing, and then full-scale production. We believe in building trust before building product.
+    <div class="hero-live-pill">Live — Lab Scale Supplier</div>
+    <h1 class="hero-title">Supplying India's<br><span>Semiconductor &amp; Industrial</span><br>Chemical Needs</h1>
+    <p class="hero-sub">Shraddha Chemical is an active laboratory-scale supplier of <strong style="color:#fff">Alumina (Al₂O₃) — 99% to 99.99% purity</strong> across 2N, 3N and 4N grades, and <strong style="color:#fff">Sodium Silicate</strong> — growing transparently toward pilot and commercial-scale manufacturing.</p>
+
+    <div class="hero-stage-cards">
+      <div class="hsc active">
+        <div class="hsc-icon">🔬</div>
+        <div class="hsc-label">Active Now</div>
+        <div class="hsc-name">Lab Scale</div>
+        <div class="hsc-time">Currently supplying</div>
+      </div>
+      <div class="hsc soon">
+        <div class="hsc-icon">🏗️</div>
+        <div class="hsc-label">12 Months</div>
+        <div class="hsc-name">Pilot Scale</div>
+        <div class="hsc-time">Target: Oct 2027</div>
+      </div>
+      <div class="hsc future">
+        <div class="hsc-icon">🏭</div>
+        <div class="hsc-label">36 Mo. from Pilot</div>
+        <div class="hsc-name">Commercial</div>
+        <div class="hsc-time">Target: ~2030</div>
+      </div>
     </div>
+
     <div class="hero-btns">
-      <a href="#journey" class="btn-primary">See Our Roadmap</a>
-      <a href="#contact" class="btn-outline">Register Interest</a>
+      <a href="#products" class="btn-primary">See Our Products</a>
+      <a href="#contact" class="btn-outline">Place an Enquiry</a>
     </div>
   </div>
 </section>
@@ -361,48 +364,44 @@
 <section id="journey">
   <div class="journey-inner">
     <div class="journey-header reveal">
-      <span class="section-tag">Our Journey</span>
-      <h2 class="section-title">Where We Are & Where We're Going</h2>
-      <p class="section-sub">We believe in radical transparency. Here is our honest, real-time progress toward becoming a full-scale semiconductor chemical manufacturer.</p>
+      <span class="section-tag">Our Production Journey</span>
+      <h2 class="section-title">Three Stages. Full Transparency.</h2>
+      <p class="section-sub">We are scaling deliberately — from laboratory bench to commercial plant. Here is exactly where we stand, and where we are headed.</p>
     </div>
 
     <div class="roadmap reveal">
 
-      <div class="roadmap-step">
-        <div class="step-circle done"><span class="step-check">✓</span></div>
-        <div class="step-status done">Completed</div>
-        <h4>Company Founded</h4>
-        <p>Shraddha Chemical established with a clear vision and focused product portfolio.</p>
+      <div class="roadmap-step active-step">
+        <div class="step-circle done">✓</div>
+        <div class="step-status done">✅ Active — Supplying Now</div>
+        <h4>Stage 1 · Laboratory Scale</h4>
+        <p>Process validated and actively producing. We are currently supplying lab-scale quantities of High-Purity Alumina and Sodium Silicate to customers for evaluation and qualification.</p>
+        <span class="timeline-chip">October 2026 — Ongoing</span>
       </div>
 
       <div class="roadmap-step">
-        <div class="step-circle active"><span class="step-spin">⚙</span></div>
-        <div class="step-status active">In Progress — Current Stage</div>
-        <h4>Process Verification</h4>
-        <p>Actively developing and testing production processes to meet semiconductor-grade purity standards.</p>
+        <div class="step-circle active">⚙</div>
+        <div class="step-status active">⏳ Upcoming — 12 Months</div>
+        <h4>Stage 2 · Pilot Scale Plant</h4>
+        <p>Following successful lab validation, we will construct a pilot-scale plant to increase output, refine the process, and begin supplying larger trial quantities to manufacturers.</p>
+        <span class="timeline-chip">Target: October 2027</span>
       </div>
 
       <div class="roadmap-step">
-        <div class="step-circle pending"><span class="step-lock">🔒</span></div>
-        <div class="step-status pending">Upcoming</div>
-        <h4>Plant Construction & Licensing</h4>
-        <p>Once process is verified, we will begin plant setup and obtain all required manufacturing licences.</p>
-      </div>
-
-      <div class="roadmap-step">
-        <div class="step-circle pending"><span class="step-lock">🔒</span></div>
-        <div class="step-status pending">Future Goal</div>
-        <h4>Manufacturing Begins</h4>
-        <p>Full-scale production and supply of electronic grade chemicals to Indian manufacturers.</p>
+        <div class="step-circle pending">🏭</div>
+        <div class="step-status pending">🔒 Future Goal</div>
+        <h4>Stage 3 · Commercial Manufacturing</h4>
+        <p>Full-scale licensed manufacturing facility — supplying commercial volumes to semiconductor and industrial manufacturers across India and beyond.</p>
+        <span class="timeline-chip">Target: ~2030 (36 mo. from Pilot)</span>
       </div>
 
     </div>
 
-    <div class="journey-note reveal">
-      <div class="note-icon">💡</div>
+    <div class="journey-transparency reveal">
+      <div class="t-icon">🌱</div>
       <div>
-        <h4>Why are we sharing this before we're ready?</h4>
-        <p>The chemical industry runs on trust. We'd rather be honest about being early-stage than make claims we cannot yet fulfill. By connecting with manufacturers and partners now, we aim to understand real industry needs — so when we do manufacture, we manufacture exactly what the market requires. Your interest and feedback today directly shapes our tomorrow.</p>
+        <h4>Why we share our roadmap openly</h4>
+        <p>We believe transparency is the foundation of trust in the chemical industry. By sharing every stage of our journey — including where we are now and what is still ahead — we help customers, partners, and collaborators make informed decisions. Our lab-scale supply today is real, our pilot timeline is committed, and our commercial vision is grounded in process validation already underway.</p>
       </div>
     </div>
   </div>
@@ -413,26 +412,27 @@
   <div class="about-inner">
     <div class="about-text reveal">
       <span class="section-tag">About Us</span>
-      <h2 class="section-title">Built on Precision.<br>Driven by Purpose.</h2>
-      <p class="section-sub">Founded to serve India's semiconductor manufacturing sector with world-class chemical inputs — we're building it right from the ground up.</p>
-      <p class="about-story">The semiconductor industry demands nothing less than perfection — impurities measured in parts per billion, consistency across every batch, and reliability in every delivery. Shraddha Chemical was born from this understanding.<br><br>We are a newly founded company focused on a carefully chosen portfolio: <strong style="color:var(--teal)">Copper Sulfate, Aluminium Oxide, and Colloidal Silica</strong> — three materials that sit at the heart of semiconductor fabrication and precision electronics manufacturing.<br><br>We are currently in the process verification phase. Every step we take is deliberate — because in our industry, getting it right matters far more than getting there fast.</p>
+      <h2 class="section-title">Precision-Built.<br>Process-Verified.<br>Ready to Supply.</h2>
+      <p class="section-sub">Founded and led by <strong style="color:var(--teal)">Vishal Kumar</strong>, Shraddha Chemical is a Mehsana-based specialty chemical company with a singular focus on semiconductor and advanced industrial chemicals.</p>
+      <p class="about-story">We began by asking a simple question: why does India — a nation powering a semiconductor manufacturing revolution — depend entirely on imports for high-purity specialty chemicals?<br><br>Shraddha Chemical was established to change that. We have developed and validated our production process at laboratory scale, producing <strong style="color:var(--teal)">Alumina (Al₂O₃) at 99% to 99.99% purity — 2N, 3N and 4N grades</strong> — from raw kaolin, and <strong style="color:var(--teal)">Sodium Silicate</strong> as a value-added byproduct. Both are actively available for supply while we scale toward our pilot and commercial phases.</p>
       <div class="about-values">
-        <div class="value-pill"><h4>Purity</h4><p>Zero compromise on chemical grade or specifications</p></div>
-        <div class="value-pill"><h4>Trust</h4><p>Honest, transparent communication always</p></div>
-        <div class="value-pill"><h4>Precision</h4><p>Accurate processes, documentation & consistency</p></div>
-        <div class="value-pill"><h4>Growth</h4><p>Growing with India's semiconductor revolution</p></div>
+        <div class="value-pill"><h4>Purity</h4><p>Semiconductor-grade standards at every stage of production</p></div>
+        <div class="value-pill"><h4>Transparency</h4><p>Honest milestones, honest status, honest timelines</p></div>
+        <div class="value-pill"><h4>Precision</h4><p>Verified processes, consistent quality, full documentation</p></div>
+        <div class="value-pill"><h4>Scale</h4><p>Building from lab → pilot → commercial with India in mind</p></div>
       </div>
     </div>
 
     <div class="about-mission reveal">
-      <div class="label">🎯 Our Mission</div>
-      <p class="mission-text">"To be the most reliable partner for factories and manufacturers who demand purity, consistency, and technical excellence in every chemical they use."</p>
+      <div class="m-label">🎯 Our Mission</div>
+      <p class="mission-text">"To supply India's semiconductor and industrial manufacturers with domestically produced, process-verified specialty chemicals — at every scale, with full transparency."</p>
       <p class="vision-text">
-        <strong style="color:var(--teal);display:block;margin-bottom:0.5rem">Our Vision</strong>
-        To grow alongside India's semiconductor revolution — supporting manufacturers with chemicals that meet global standards, backed by local expertise and trusted long-term relationships.
+        <strong style="color:var(--teal);display:block;margin-bottom:.5rem">Our Vision</strong>
+        To become a trusted Indian producer of high-purity specialty chemicals — reducing import dependency for semiconductor-grade materials and scaling alongside India's electronics manufacturing growth.
       </p>
       <div class="founders-note">
-        "We chose to build our website before our plant — because relationships and trust take longer to build than infrastructure. We want to connect with the industry from day one."
+        "We chose to start supplying at lab scale — because it keeps us accountable to real customers, real feedback, and real quality benchmarks, long before we invest in a commercial plant."<br>
+        <strong style="color:rgba(255,255,255,.7)">— Vishal Kumar, Founder &amp; Director</strong>
       </div>
     </div>
   </div>
@@ -442,93 +442,111 @@
 <section id="products">
   <div class="products-inner">
     <div class="products-header reveal">
-      <span class="section-tag">Planned Products</span>
-      <h2 class="section-title">Our Future Product Portfolio</h2>
+      <div class="products-supply-badge">Currently Supplying at Lab Scale</div>
+      <span class="section-tag">Our Products</span>
+      <h2 class="section-title">Alumina 99% → 99.99%.<br>Sodium Silicate.<br>Both Available Now.</h2>
     </div>
-    <div class="products-disclaimer reveal">
-      <strong>📋 Please Note:</strong> The products listed below represent our <strong>planned manufacturing portfolio</strong>. These specifications are our target grades. We are currently in process verification — products are <strong>not yet available for sale or supply</strong>. Register your interest and we will notify you when we are production-ready.
+
+    <div class="products-note reveal">
+      <strong>📦 Supply Status:</strong> Both products below are available for supply at <strong>laboratory scale</strong> quantities right now. Larger pilot-scale quantities are targeted from <strong>October 2027</strong>. Contact us to discuss your requirements, receive samples, or request a Certificate of Analysis (COA).
     </div>
 
     <div class="product-cards">
 
-      <div class="product-card reveal">
-        <div class="product-card-top">
-          <div class="product-emoji">🔵</div>
-          <h3>Copper Sulfate</h3>
-          <span class="product-grade">Electronic Grade</span>
-          <span class="product-future-tag">Planned</span>
-        </div>
-        <div class="product-card-body">
-          <p class="product-tagline">The Foundation of Precision Electroplating</p>
-          <p class="product-desc">Targeted for PCB manufacturing, semiconductor interconnect plating, and electrodeposition. Our goal is electronic-grade purity with verified batch consistency.</p>
-          <table class="spec-table">
-            <tr><td>Target Purity</td><td>≥ 99.9%</td></tr>
-            <tr><td>Form</td><td>Crystalline / Solution</td></tr>
-            <tr><td>Application</td><td>PCB plating, via filling</td></tr>
-          </table>
-          <div class="product-industries">
-            <div class="label">Target Industries</div>
-            <div class="industry-tags">
-              <span class="industry-tag">PCB Manufacturers</span>
-              <span class="industry-tag">Semiconductor Fabs</span>
-              <span class="industry-tag">Electronics Assembly</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
+      <!-- HPA -->
       <div class="product-card reveal">
         <div class="product-card-top">
           <div class="product-emoji">⚪</div>
-          <h3>
-            Aluminium Oxide
-          </h3>
-          <span class="product-grade">Semiconductor Grade</span>
-          <span class="product-future-tag">Planned</span>
+          <h3>Alumina — 99% to 99.99% Purity</h3>
+          <div class="badge-row">
+            <span class="product-grade">2N · 3N · 4N Grades</span>
+            <span class="badge-live">● Supplying Now</span>
+          </div>
         </div>
         <div class="product-card-body">
-          <p class="product-tagline">Unmatched Hardness. Unrivalled Precision.</p>
-          <p class="product-desc">Planned for precision polishing, lapping, and wafer surface preparation with controlled particle sizes suited to semiconductor fabrication environments.</p>
-          <table class="spec-table">
-            <tr><td>Target Purity</td><td>≥ 99.5%</td></tr>
-            <tr><td>Particle Size</td><td>Nano to micro range</td></tr>
-            <tr><td>Form</td><td>Powder / Slurry</td></tr>
-          </table>
-          <div class="product-industries">
-            <div class="label">Target Industries</div>
-            <div class="industry-tags">
-              <span class="industry-tag">Wafer Fabs</span>
-              <span class="industry-tag">Optical Components</span>
-              <span class="industry-tag">Material Processing</span>
+          <p class="product-tagline">From Standard Industrial to Semiconductor-Grade — We Supply the Full Purity Spectrum</p>
+          <p class="product-desc">Our alumina (Al₂O₃) is produced from raw kaolin (Kamin / Imerys) through a validated chemical conversion process. We supply three purity grades — from 2N (99%) for industrial applications to 4N (99.99%) for semiconductor and advanced electronics use.</p>
+
+          <!-- PURITY TIER VISUAL -->
+          <div class="purity-section">
+            <div class="p-label">🎯 Available Purity Grades</div>
+            <div class="purity-tiers">
+              <div class="purity-tier t2n">
+                <div class="t-grade">2N</div>
+                <div class="t-pct">≥ 99.0%</div>
+                <div class="t-use">Industrial &amp; refractory use</div>
+              </div>
+              <div class="purity-tier t3n">
+                <div class="t-grade">3N</div>
+                <div class="t-pct">≥ 99.9%</div>
+                <div class="t-use">LED, EV batteries, optics</div>
+              </div>
+              <div class="purity-tier t4n">
+                <div class="t-grade">4N</div>
+                <div class="t-pct">≥ 99.99%</div>
+                <div class="t-use">Semiconductor &amp; wafer fabs</div>
+              </div>
             </div>
+            <div class="purity-bar-wrap">
+              <div class="purity-bar-track"></div>
+              <div class="purity-bar-labels">
+                <span>99.0% (2N)</span>
+                <span>99.9% (3N)</span>
+                <span>99.99% (4N)</span>
+              </div>
+            </div>
+          </div>
+
+          <table class="spec-table">
+            <tr><td>Raw Material</td><td>Kaolin (Kamin / Imerys)</td></tr>
+            <tr><td>Purity Range</td><td>99% (2N) → 99.99% (4N)</td></tr>
+            <tr><td>Form</td><td>Fine Powder / Slurry</td></tr>
+            <tr><td>Particle Size</td><td>Nano to micro range</td></tr>
+            <tr><td>Current Supply</td><td>Lab-scale quantities</td></tr>
+          </table>
+          <div class="product-avail avail-now">
+            <strong>✅ Available Now (Lab Scale)</strong> — Supply grade as per your requirement (2N / 3N / 4N). Full COA &amp; process documentation provided. Pilot-scale supply targeted October 2027.
+          </div>
+          <div class="industry-tags">
+            <span class="industry-tag">Wafer Fabs (4N)</span>
+            <span class="industry-tag">LED Manufacturing (3N)</span>
+            <span class="industry-tag">EV Batteries (3N)</span>
+            <span class="industry-tag">Optical Components (3N/4N)</span>
+            <span class="industry-tag">Refractory &amp; Industrial (2N)</span>
           </div>
         </div>
       </div>
 
+      <!-- Sodium Silicate -->
       <div class="product-card reveal">
         <div class="product-card-top">
-          <div class="product-emoji">🔮</div>
-          <h3>
-            Colloidal Silica
-            </h3>
-          <span class="product-grade">High-Purity Grade</span>
-          <span class="product-future-tag">Planned</span>
+          <div class="product-emoji">🧪</div>
+          <h3>Sodium Silicate</h3>
+          <div class="badge-row">
+            <span class="product-grade">Industrial Grade</span>
+            <span class="badge-byproduct">Byproduct</span>
+            <span class="badge-live">● Supplying Now</span>
+          </div>
         </div>
         <div class="product-card-body">
-          <p class="product-tagline">Sub-Nanometer Finish, Every Time.</p>
-          <p class="product-desc">Planned as a key component for CMP slurries in semiconductor wafer fabrication — targeting exceptional surface finish, minimal contamination, and stable particle distribution.</p>
+          <p class="product-tagline">Value-Added Byproduct from Our HPA Process</p>
+          <p class="product-desc">Sodium Silicate is produced as a valuable byproduct from our High-Purity Alumina manufacturing process using industrial-grade sodium silicate feedstock. This makes our overall process highly resource-efficient with zero byproduct waste.</p>
           <table class="spec-table">
-            <tr><td>Target Particle Size</td><td>5 nm – 100 nm</td></tr>
-            <tr><td>pH Range</td><td>Customizable</td></tr>
-            <tr><td>Form</td><td>Stable aqueous dispersion</td></tr>
+            <tr><td>Source</td><td>HPA manufacturing byproduct</td></tr>
+            <tr><td>Feedstock</td><td>Industrial-grade sodium silicate</td></tr>
+            <tr><td>Grade</td><td>Industrial</td></tr>
+            <tr><td>Form</td><td>Liquid solution / Solid</td></tr>
+            <tr><td>Current Supply</td><td>Lab-scale quantities</td></tr>
           </table>
-          <div class="product-industries">
-            <div class="label">Target Industries</div>
-            <div class="industry-tags">
-              <span class="industry-tag">Semiconductor Mfg</span>
-              <span class="industry-tag">Display Panels</span>
-              <span class="industry-tag">Precision Optics</span>
-            </div>
+          <div class="product-avail avail-now">
+            <strong>✅ Available Now (Lab Scale)</strong> — Available alongside HPA orders. Ideal for industrial customers seeking a reliable domestic supply of sodium silicate.
+          </div>
+          <div class="industry-tags">
+            <span class="industry-tag">Paper &amp; Packaging</span>
+            <span class="industry-tag">Detergents</span>
+            <span class="industry-tag">Construction</span>
+            <span class="industry-tag">Water Treatment</span>
+            <span class="industry-tag">Adhesives</span>
           </div>
         </div>
       </div>
@@ -536,9 +554,9 @@
     </div>
 
     <div class="products-cta reveal">
-      <h3>Interested in Our Products?</h3>
-      <p>Register your interest now. We will contact you as soon as we are production-ready — and your requirements will help us shape our supply capacity.</p>
-      <a href="#contact" class="btn-primary">Register Your Interest →</a>
+      <h3>Ready to Place an Order or Request a Sample?</h3>
+      <p>Lab-scale quantities available now. Share your specifications and we'll respond with COA, pricing, and lead times within 24 hours.</p>
+      <a href="#contact" class="btn-primary">Get in Touch →</a>
     </div>
   </div>
 </section>
@@ -547,44 +565,54 @@
 <section id="contact">
   <div class="contact-inner">
     <div class="reveal">
-      <span class="section-tag">Connect With Us</span>
-      <h2 class="section-title">Let's Start a Conversation.</h2>
-      <p class="section-sub">Even though we're not yet manufacturing, we'd love to understand your requirements, answer questions, and keep you updated on our progress.</p>
+      <span class="section-tag">Contact Us</span>
+      <h2 class="section-title">Let's Talk Business.</h2>
+      <p class="section-sub" style="margin-bottom:2.2rem">Whether you need lab-scale supply, want to register for pilot-scale quantities, or simply want to know more — we're here.</p>
 
       <div class="contact-detail">
         <div class="contact-icon">📍</div>
-        <div class="contact-detail-text"><h4>Location</h4><p>Mehsana, Gujarat, India - 384002</p></div>
+        <div class="contact-detail-text">
+          <h4>Address</h4>
+          <p>Vallabh Park House, Near Highway Road,<br>Mehsana, Gujarat, India</p>
+        </div>
       </div>
       <div class="contact-detail">
         <div class="contact-icon">📧</div>
-        <div class="contact-detail-text"><h4>Email</h4>
-          <p><a style="text-decoration: none;color:#1a1a2e" href="mailto:procurement@shraddhachemical.com">procurement@shraddhachemical.com</a></p>
-          <p><a style="text-decoration: none;color:#1a1a2e" href="mailto:RnD@shraddhachemical.com">RnD@shraddhachemical.com</a></p>
+        <div class="contact-detail-text">
+          <h4>Email</h4>
+          <p>Procurement@shraddhachemical.com</p>
         </div>
       </div>
       <div class="contact-detail">
         <div class="contact-icon">📞</div>
-        <div class="contact-detail-text"><h4>Phone / WhatsApp</h4><p>+91 9664870193</p></div>
+        <div class="contact-detail-text">
+          <h4>Phone / WhatsApp</h4>
+          <p>+91 9664870193</p>
+        </div>
       </div>
       <div class="contact-detail">
         <div class="contact-icon">🕐</div>
-        <div class="contact-detail-text"><h4>Business Hours</h4><p>Mon – Sat: 9:00 AM – 6:00 PM IST</p></div>
+        <div class="contact-detail-text">
+          <h4>Business Hours</h4>
+          <p>Mon – Sat: 9:00 AM – 6:00 PM IST</p>
+        </div>
       </div>
 
       <div class="why-contact">
-        <h4>How can we help right now?</h4>
+        <h4>How we can help you right now</h4>
         <ul>
-          <li>Register interest for when we begin production</li>
-          <li>Share your technical specifications & requirements</li>
-          <li>Get updates on our progress milestones</li>
-          <li>Discuss future supply partnerships early</li>
-          <li>Ask questions about our process or timeline</li>
+          <li>Supply lab-scale quantities of HPA or Sodium Silicate</li>
+          <li>Provide product samples with full COA documentation</li>
+          <li>Share technical specifications and process details</li>
+          <li>Register you for pilot-scale supply (October 2027)</li>
+          <li>Discuss long-term commercial supply partnerships</li>
+          <li>Answer questions about our production process &amp; timeline</li>
         </ul>
       </div>
     </div>
 
     <div class="contact-form reveal">
-      <h3>Get in Touch</h3>
+      <h3>Send Us an Enquiry</h3>
       <div class="form-row">
         <div class="form-group"><label>Full Name</label><input type="text" placeholder="Your name"/></div>
         <div class="form-group"><label>Company Name</label><input type="text" placeholder="Your company"/></div>
@@ -597,21 +625,24 @@
         <label>Product of Interest</label>
         <select>
           <option value="">Select a product</option>
-          <option>Copper Sulfate (Electronic Grade)</option>
-          <option>Aluminium Oxide (Semiconductor Grade)</option>
-          <option>Colloidal Silica (High-Purity)</option>
-          <option>All Products / Multiple</option>
+          <option>Alumina 2N (≥99.0%) — Industrial Grade</option>
+          <option>Alumina 3N (≥99.9%) — LED / EV / Optics Grade</option>
+          <option>Alumina 4N (≥99.99%) — Semiconductor Grade</option>
+          <option>Sodium Silicate — Industrial Grade</option>
+          <option>Multiple / Discuss Requirements</option>
+          <option>Pilot Scale Registration (Oct 2027)</option>
+          <option>Commercial Scale Partnership (~2030)</option>
         </select>
       </div>
       <div class="form-group">
-        <label>Expected Quantity Required</label>
-        <input type="text" placeholder="e.g. 50 kg/month, 200 L per batch, Bulk"/>
+        <label>Quantity / Volume Required</label>
+        <input type="text" placeholder="e.g. 5 kg sample / 50 kg/month / Pilot-scale qty"/>
       </div>
       <div class="form-group">
         <label>Message / Requirements</label>
-        <textarea placeholder="Tell us about your current supply needs, process requirements, or any questions about our timeline and products..."></textarea>
+        <textarea placeholder="Tell us about your application, purity requirements, industry, or any questions about supply, process, or our roadmap..."></textarea>
       </div>
-      <button class="form-submit">Send Message →</button>
+      <button class="form-submit">Send Enquiry →</button>
     </div>
   </div>
 </section>
@@ -621,7 +652,7 @@
   <div class="footer-inner">
     <div>
       <div class="footer-logo">Shraddha <span>Chemical</span></div>
-      <div class="footer-tagline">Semiconductor & Electronic Grade Chemicals — Coming Soon</div>
+      <div class="footer-tagline">Alumina (99% – 99.99% · 2N/3N/4N) &amp; Sodium Silicate | Lab Scale Supplier | Mehsana, Gujarat</div>
     </div>
     <ul class="footer-links">
       <li><a href="#home">Home</a></li>
@@ -631,44 +662,33 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
-  <div class="footer-copy">© 2025 Shraddha Chemical. All rights reserved. | Currently in Process Verification Stage — Manufacturing Starting Soon.</div>
+  <div class="footer-copy">© 2026 Shraddha Chemical, Mehsana, Gujarat, India | Founder: Vishal Kumar | Procurement@shraddhachemical.com | +91 9664870193</div>
 </footer>
 
 <script>
   const reveals = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
       if (entry.isIntersecting) {
         const siblings = Array.from(entry.target.parentNode.children);
-        const delay = 80 * (siblings.indexOf(entry.target) % 5);
+        const delay = 75 * (siblings.indexOf(entry.target) % 5);
         setTimeout(() => entry.target.classList.add('visible'), delay);
-        observer.unobserve(entry.target);
+        obs.unobserve(entry.target);
       }
     });
   }, { threshold: 0.1 });
-  reveals.forEach(el => observer.observe(el));
+  reveals.forEach(el => obs.observe(el));
 
   window.addEventListener('scroll', () => {
-    const sections = document.querySelectorAll('section');
-    const navLinks = document.querySelectorAll('.nav-links a');
-    let current = '';
-    sections.forEach(sec => { if (window.scrollY >= sec.offsetTop - 100) current = sec.getAttribute('id'); });
-    navLinks.forEach(link => {
-      link.style.color = '';
-      if (link.getAttribute('href') === '#' + current) link.style.color = 'var(--teal)';
+    const secs = document.querySelectorAll('section');
+    const links = document.querySelectorAll('.nav-links a');
+    let cur = '';
+    secs.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+    links.forEach(l => {
+      l.style.color = '';
+      if (l.getAttribute('href') === '#' + cur) l.style.color = 'var(--teal)';
     });
   });
-
-  function toggleMenu() {
-    document.querySelector('.nav-links').classList.toggle('active');
-}
-
-document.querySelectorAll('.nav-links a').forEach(link => {
-    link.addEventListener('click', () => {
-        document.querySelector('.nav-links').classList.remove('active');
-    });
-});
 </script>
-
 </body>
 </html>
